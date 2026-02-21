@@ -1,0 +1,78 @@
+.calendar-content {
+  flex: 1;
+  padding: 40px;
+  background: #0b1220;
+  color: white;
+}
+
+.calendar-subtitle {
+  color: #9ca3af;
+  margin-bottom: 20px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30px 0;
+}
+
+.calendar-controls button {
+  background: #1e293b;
+  border: none;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 8px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.calendar-controls button:hover {
+  background: #6366f1;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 20px;
+}
+
+.calendar-day-name {
+  text-align: center;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.calendar-cell {
+  height: 100px;
+  background: #111827;
+  border-radius: 16px;
+  padding: 10px;
+  position: relative;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.calendar-cell:hover {
+  background: #1f2937;
+}
+
+.calendar-cell span {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+}
+
+.today {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+}
+
+.task-dot {
+  width: 10px;
+  height: 10px;
+  background: #22d3ee;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+}
